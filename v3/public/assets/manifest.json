@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "car": {
+    "id": "rx350-2020-luxury",
+    "url": null,
+    "source": null,
+    "license": null,
+    "author": null,
+    "publicRedistributionApproved": false,
+    "nodes": {
+      "driverEye": "DriverEye",
+      "steering": "SteeringWheel",
+      "speed": "SpeedNeedle",
+      "rpm": "RpmNeedle",
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ]
+    }
+  },
+  "environment": {
+    "hdri": null,
+    "snowColor": null,
+    "snowNormal": null,
+    "snowRoughness": null,
+    "roadColor": null,
+    "roadNormal": null,
+    "roadRoughness": null,
+    "trees": []
+  }
+}

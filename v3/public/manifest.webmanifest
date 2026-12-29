@@ -1,0 +1,9 @@
+{
+  "name": "WINTER DRIVE",
+  "short_name": "WINTER DRIVE",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#141b20",
+  "theme_color": "#141b20"
+}
